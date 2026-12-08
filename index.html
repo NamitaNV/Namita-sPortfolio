@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Namita Nandakumar Varier — Software Engineer</title>
+  <meta name="description" content="Portfolio of Namita Nandakumar Varier — software engineer building Python backends, full-stack apps and generative AI systems. Meet NAMI, the interactive portfolio robot." />
+  <meta name="theme-color" content="#05070d" />
+  <meta property="og:title" content="Namita Nandakumar Varier — Software Engineer" />
+  <meta property="og:description" content="Python · Full-Stack · Generative AI. Explore projects, experience and meet NAMI, the interactive robot." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070a12'/%3E%3Crect x='11' y='17' width='42' height='32' rx='12' fill='%230f2a33' stroke='%2322d3ee' stroke-width='2'/%3E%3Ccircle cx='24' cy='32' r='4.5' fill='%2322d3ee'/%3E%3Ccircle cx='40' cy='32' r='4.5' fill='%2322d3ee'/%3E%3Cpath d='M26 41h12' stroke='%2322d3ee' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Namita Nandakumar Varier",
+      "jobTitle": "Software Engineer",
+      "email": "mailto:namitanv0912@gmail.com",
+      "telephone": "+91-73972-72463",
+      "address": { "@type": "PostalAddress", "addressLocality": "Chennai", "addressCountry": "IN" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Chennai Institute of Technology" },
+      "sameAs": [
+        "https://github.com/NamitaNV",
+        "https://www.linkedin.com/in/namita-nv-dev"
+      ],
+      "knowsAbout": ["Python", "FastAPI", "React", "Generative AI", "RAG", "Machine Learning", "Docker", "PostgreSQL"]
+    }
+  </script>
+  <noscript>
+    <style>
+      .reveal { opacity: 1; transform: none; }
+      .carousel-stage { height: auto; perspective: none; }
+      .carousel { position: static; }
+      .slide { position: static; width: auto; height: auto; margin: 0 0 18px; transform: none !important; opacity: 1 !important; pointer-events: auto !important; }
+      .slide-inner { height: auto; }
+      .car-btn, .dots, .car-hint, .chat-panel, .bot-launcher { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Namita — home">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">namita<span class="dot-accent">.</span>nv</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="assets/Namita-Nandakumar-Varier-Resume.pdf" download>
+          Resume
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></svg>
+        </a>
+        <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="glow glow-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse-dot"></span> Chennai, India · Open to opportunities</p>
+          <h1 class="reveal">Hi, I'm Namita.<br />I build <span class="gradient-text">intelligent</span><br />software.</h1>
+          <p class="hero-role reveal">Currently: <span class="role-swap" id="roleSwap">Python backend engineer</span></p>
+          <p class="hero-sub reveal">Computer Science graduate turning ideas into tested APIs, clean data pipelines and GenAI features that hold up outside the demo. I like the messy middle of shipping software.</p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary" href="#projects">
+              Explore my work
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <button class="btn btn-outline" data-open-chat>
+              <span class="mini-bot-icon" aria-hidden="true"><i></i><i></i></span>
+              Ask NAMI
+            </button>
+          </div>
+          <div class="hero-socials reveal">
+            <a href="https://github.com/NamitaNV" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/namita-nv-dev" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.84 0-2.12 1.44-2.12 2.9V21h-4V9Z"/></svg>
+            </a>
+            <a href="mailto:namitanv0912@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="hero-socials-label">Say hello</span>
+          </div>
+        </div>
+
+        <!-- Interactive robot -->
+        <div class="robot-stage reveal" id="robotStage">
+          <div class="orbit orbit-a" aria-hidden="true"></div>
+          <div class="orbit orbit-b" aria-hidden="true"></div>
+          <div class="orbit-core" aria-hidden="true"></div>
+
+          <span class="tech-chip chip-1" aria-hidden="true">RAG</span>
+          <span class="tech-chip chip-2" aria-hidden="true">FastAPI</span>
+          <span class="tech-chip chip-3" aria-hidden="true">PyTorch</span>
+
+          <div class="speech" id="speech" aria-live="polite">
+            <span class="speech-dot"></span>
+            <p id="speechText">Hi, I'm NAMI — Namita's portfolio bot. Click me or ask a question!</p>
+          </div>
+
+          <div class="robot" id="robot" role="button" tabindex="0" aria-label="NAMI, interactive portfolio assistant. Click to chat.">
+            <div class="robot-float">
+              <div class="robot-antenna" aria-hidden="true"></div>
+              <div class="robot-head">
+                <span class="robot-ear left" aria-hidden="true"></span>
+                <span class="robot-ear right" aria-hidden="true"></span>
+                <div class="robot-face">
+                  <div class="robot-eyes">
+                    <span class="eye"><span class="pupil"></span></span>
+                    <span class="eye"><span class="pupil"></span></span>
+                  </div>
+                  <span class="robot-cheek left" aria-hidden="true"></span>
+                  <span class="robot-cheek right" aria-hidden="true"></span>
+                  <span class="robot-mouth" aria-hidden="true"></span>
+                </div>
+              </div>
+              <div class="robot-neck" aria-hidden="true"></div>
+              <div class="robot-body">
+                <div class="robot-chest" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="robot-arm left" aria-hidden="true"><span class="hand"></span></div>
+                <div class="robot-arm right" aria-hidden="true"><span class="hand"></span></div>
+                <div class="robot-badge" aria-hidden="true">NAMI</div>
+              </div>
+            </div>
+            <div class="robot-shadow" aria-hidden="true"></div>
+          </div>
+          <p class="robot-hint">Tap NAMI · eyes follow you</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+        <span></span> scroll
+      </a>
+    </section>
+
+    <!-- ================= TICKER ================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Python</span><span>ASP.NET Core</span><span>SignalR</span><span>FastAPI</span><span>Flask</span><span>Spring Boot</span><span>React</span><span>LangChain</span><span>RAG</span><span>PyTorch</span><span>TensorFlow</span><span>Docker</span><span>PostgreSQL</span><span>MySQL</span><span>Firebase</span><span>Streamlit</span><span>AWS</span><span>pytest</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>Python</span><span>ASP.NET Core</span><span>SignalR</span><span>FastAPI</span><span>Flask</span><span>Spring Boot</span><span>React</span><span>LangChain</span><span>RAG</span><span>PyTorch</span><span>TensorFlow</span><span>Docker</span><span>PostgreSQL</span><span>MySQL</span><span>Firebase</span><span>Streamlit</span><span>AWS</span><span>pytest</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= STATS ================= -->
+    <div class="container">
+      <div class="stats reveal">
+        <div class="stat"><strong><span data-count="4">0</span></strong><span>Internships</span></div>
+        <div class="stat"><strong><span data-count="6">0</span></strong><span>Featured builds</span></div>
+        <div class="stat"><strong><span data-count="35">0</span></strong><span>Public repos</span></div>
+        <div class="stat"><strong><span data-count="260">0</span>+</strong><span>LeetCode solved</span></div>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow reveal">01 — About</p>
+          <h2 class="section-title reveal">Curious engineer.<br /><span class="gradient-text">End-to-end</span> builder.</h2>
+          <div class="about-text reveal">
+            <p>I'm a Computer Science and Engineering graduate from Chennai Institute of Technology. My favourite kind of work lives between layers: a FastAPI service talking to PostgreSQL, a RAG pipeline that needs guardrails, a React screen that has to make complicated data feel simple.</p>
+            <p>Across four internships I've built Python backends around LLMs, shipped Java full-stack features, and wired React interfaces to Firebase and Generative AI APIs. I care about the unglamorous parts too — schema validation, tenant isolation, automated tests and CI/CD — because that's what makes a demo into a product.</p>
+            <p>Outside the editor, I'm solving LeetCode problems, breaking down ML papers, or explaining why the robot in the corner is watching your cursor.</p>
+          </div>
+          <div class="about-tags reveal">
+            <span>Problem solver</span><span>Fast learner</span><span>Test-minded</span><span>Team player</span>
+          </div>
+        </div>
+        <aside class="fact-card reveal">
+          <div class="fact-head">
+            <span class="live-dot"></span>
+            <span>Currently</span>
+          </div>
+          <ul class="fact-list">
+            <li><span>Based in</span><strong>Chennai, India</strong></li>
+            <li><span>Focus</span><strong>Python · GenAI · Full-stack</strong></li>
+            <li><span>Education</span><strong>B.E. CSE, 2025</strong></li>
+            <li><span>Latest</span><strong>Dev Intern @ Evolve Robot Lab</strong></li>
+            <li><span>Status</span><strong class="available">Open to opportunities</strong></li>
+          </ul>
+          <a class="fact-link" href="#contact">Let's work together <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">02 — Toolkit</p>
+            <h2 class="section-title reveal">Tools I reach for.</h2>
+          </div>
+          <p class="section-sub reveal">From prompt pipelines to production containers — the stack behind the work.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-num">01</span><h3>Languages</h3></div>
+            <div class="tags">
+              <span>Python</span><span>SQL</span><span>Java</span><span>JavaScript (ES6+)</span><span>HTML5</span><span>CSS3</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-num">02</span><h3>Backend &amp; Web</h3></div>
+            <div class="tags">
+              <span>FastAPI</span><span>Flask</span><span>Spring Boot</span><span>React.js</span><span>REST APIs</span><span>JSON</span><span>Token Auth</span><span>JDBC</span><span>Maven</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-num">03</span><h3>AI, ML &amp; Data</h3></div>
+            <div class="tags">
+              <span>LLMs</span><span>RAG</span><span>LangChain</span><span>Prompt Engineering</span><span>OpenAI</span><span>Gemini</span><span>Groq</span><span>Ollama</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>YOLOv8</span><span>Pandas</span><span>NumPy</span><span>Streamlit</span><span>Tableau</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-num">04</span><h3>Databases &amp; DevOps</h3></div>
+            <div class="tags">
+              <span>PostgreSQL</span><span>MySQL</span><span>Firebase</span><span>Docker</span><span>Docker Compose</span><span>Linux</span><span>Git</span><span>GitHub</span><span>CI/CD</span><span>pytest</span><span>AWS</span><span>Azure</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">03 — Experience</p>
+            <h2 class="section-title reveal">Where I've <span class="gradient-text">built</span>.</h2>
+          </div>
+          <p class="section-sub reveal">Four internships across AI backends, full-stack engineering and frontend development.</p>
+        </div>
+        <div class="timeline">
+          <article class="exp-item reveal">
+            <span class="exp-dot" aria-hidden="true"></span>
+            <div class="exp-head">
+              <div>
+                <h3>Developer Intern</h3>
+                <p class="exp-company">Evolve Robot Lab · Chennai</p>
+              </div>
+              <span class="exp-date">Jun 2026 — Oct 2026</span>
+            </div>
+            <ul>
+              <li>Developed Python backend applications integrating LLMs, Retrieval-Augmented Generation workflows and external REST APIs for interactive web interfaces.</li>
+              <li>Engineered prompt pipelines, built automated validation workflows to verify API responses, and resolved model output anomalies to improve reliability.</li>
+            </ul>
+          </article>
+          <article class="exp-item reveal">
+            <span class="exp-dot" aria-hidden="true"></span>
+            <div class="exp-head">
+              <div>
+                <h3>AI/ML Trainee &amp; Developer</h3>
+                <p class="exp-company">Udacity (AI/ML for ATCI) · Remote</p>
+              </div>
+              <span class="exp-date">Oct 2025 — Jan 2026</span>
+            </div>
+            <ul>
+              <li>Built end-to-end machine learning and deep learning pipelines in PyTorch and TensorFlow covering preprocessing, model evaluation and FastAPI deployment.</li>
+              <li>Applied NLP and computer vision techniques, benchmarked deep-learning architectures for latency and efficiency, and explored reinforcement learning agents.</li>
+            </ul>
+          </article>
+          <article class="exp-item reveal">
+            <span class="exp-dot" aria-hidden="true"></span>
+            <div class="exp-head">
+              <div>
+                <h3>Java Full-Stack Developer Intern</h3>
+                <p class="exp-company">Zidio Development · Remote</p>
+              </div>
+              <span class="exp-date">Apr 2025 — May 2025</span>
+            </div>
+            <ul>
+              <li>Built reusable React.js components and integrated user-facing features with Java Spring Boot REST services in an Agile CI/CD workflow.</li>
+              <li>Designed and queried relational MySQL schemas via JDBC, automated builds with Maven, and participated in peer code reviews and API testing.</li>
+            </ul>
+          </article>
+          <article class="exp-item reveal">
+            <span class="exp-dot" aria-hidden="true"></span>
+            <div class="exp-head">
+              <div>
+                <h3>Web Developer Intern</h3>
+                <p class="exp-company">AIVIREX Innovations · Remote</p>
+              </div>
+              <span class="exp-date">Jun 2023 — Sep 2023</span>
+            </div>
+            <ul>
+              <li>Developed responsive web interfaces using React.js, HTML5, CSS3 and JavaScript connected to Firebase and Generative AI APIs.</li>
+              <li>Tested end-to-end UI workflows and resolved frontend defects to improve usability and page responsiveness.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section section-alt projects-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">04 — Projects</p>
+            <h2 class="section-title reveal">Spin through my <span class="gradient-text">work</span>.</h2>
+          </div>
+          <p class="section-sub reveal">Drag the carousel, click a card, or let it turn on its own. Every build links to its code.</p>
+        </div>
+
+        <div class="carousel-shell reveal">
+          <div class="carousel-stage" id="carouselStage" tabindex="0" aria-label="Project carousel. Drag or use arrow keys to rotate.">
+            <div class="carousel" id="carousel">
+              <article class="slide" data-index="0">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">01</span><span class="slide-badge">Real-Time / Full-Stack</span></div>
+                  <h3>Flowboard</h3>
+                  <p class="slide-sub">Real-time Kanban with agentic automation</p>
+                  <p class="slide-desc">A real-time collaborative Kanban board with strongly typed SignalR WebSockets, optimistic UI updates, EF Core optimistic concurrency, column permissions, and live presence. Includes a bounded perceive&ndash;plan&ndash;act&ndash;observe automation agent with dry-run previews and atomic audit logs to assign high-priority work, enforce WIP limits, and flag stale cards.</p>
+                  <div class="slide-metrics">
+                    <div><strong>Live</strong><span>SignalR sync</span></div>
+                    <div><strong>Agentic</strong><span>automation</span></div>
+                    <div><strong>RBAC</strong><span>+ audit log</span></div>
+                  </div>
+                  <div class="tags"><span>ASP.NET Core 9</span><span>SignalR</span><span>React 19</span><span>TypeScript</span><span>EF Core</span><span>SQLite</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/Realtime-Signal-Kanban-board-and-Status-board" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">?</span></a>
+                </div>
+              </article>
+
+              <article class="slide" data-index="1">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">02</span><span class="slide-badge">AI Backend</span></div>
+                  <h3>PolicyGuard Ops</h3>
+                  <p class="slide-sub">Dockerized multi-tenant AI agent</p>
+                  <p class="slide-desc">Containerized multi-tenant backend with token auth, JSON schema validation, server-side tenant isolation, SQL job queueing (FOR UPDATE SKIP LOCKED), SHA-256 human-in-the-loop approvals and 26 automated tests.</p>
+                  <div class="slide-metrics">
+                    <div><strong>26</strong><span>tests</span></div>
+                    <div><strong>Multi</strong><span>tenant</span></div>
+                    <div><strong>Docker</strong><span>compose</span></div>
+                  </div>
+                  <div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Ollama</span><span>pytest</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/Policy_Guard_ops" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+
+              <article class="slide" data-index="2">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">03</span><span class="slide-badge">GenAI</span></div>
+                  <h3>GenAI Hub</h3>
+                  <p class="slide-sub">Multimodal assistant &amp; API orchestrator</p>
+                  <p class="slide-desc">Multi-turn AI assistant with RAG Q&amp;A over PDFs, image analysis and image generation — with automatic fallback across cloud and local LLM APIs so answers keep flowing when a provider fails.</p>
+                  <div class="slide-metrics">
+                    <div><strong>RAG</strong><span>over PDFs</span></div>
+                    <div><strong>3</strong><span>providers</span></div>
+                    <div><strong>Auto</strong><span>fallback</span></div>
+                  </div>
+                  <div class="tags"><span>Python</span><span>LangChain</span><span>Gemini</span><span>OpenAI</span><span>Ollama</span><span>Gradio</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/Gen_GradioAI" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+
+              <article class="slide" data-index="3">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">04</span><span class="slide-badge">Machine Learning</span></div>
+                  <h3>Fake News Detector</h3>
+                  <p class="slide-sub">NLP classifier + student analytics</p>
+                  <p class="slide-desc">Cleaned 44,898 articles to prevent leakage and trained an NLP logistic regression model reaching 99.59% accuracy and 99.55% F1. Also built a leak-free 5-fold CV regression pipeline with CLI and what-if dashboard.</p>
+                  <div class="slide-metrics">
+                    <div><strong>99.59%</strong><span>accuracy</span></div>
+                    <div><strong>44.9k</strong><span>articles</span></div>
+                    <div><strong>21</strong><span>tests</span></div>
+                  </div>
+                  <div class="tags"><span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>Streamlit</span><span>pytest</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/FakenewsDetector" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+
+              <article class="slide" data-index="4">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">05</span><span class="slide-badge">Data / EDA</span></div>
+                  <h3>Netflix Catalog EDA</h3>
+                  <p class="slide-sub">Analysis, dashboards &amp; storytelling</p>
+                  <p class="slide-desc">Explored 8,807 Netflix titles with scripted EDA producing 18 charts, then packaged the findings into a 9-tab Streamlit app and a Tableau dashboard for non-technical readers.</p>
+                  <div class="slide-metrics">
+                    <div><strong>8,807</strong><span>titles</span></div>
+                    <div><strong>18</strong><span>charts</span></div>
+                    <div><strong>9</strong><span>dashboard tabs</span></div>
+                  </div>
+                  <div class="tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Streamlit</span><span>Tableau</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/Movie-and-TV-analysis" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+
+              <article class="slide" data-index="5">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">06</span><span class="slide-badge">Monitoring</span></div>
+                  <h3>API Failure Predictor</h3>
+                  <p class="slide-sub">Real-time API health monitoring</p>
+                  <p class="slide-desc">A JavaScript monitoring system that lets users register a URL and continuously checks its performance and health by sending periodic requests — surfacing failures before users notice them.</p>
+                  <div class="slide-metrics">
+                    <div><strong>Live</strong><span>monitoring</span></div>
+                    <div><strong>URL</strong><span>health checks</span></div>
+                    <div><strong>JS</strong><span>frontend</span></div>
+                  </div>
+                  <div class="tags"><span>JavaScript</span><span>REST</span><span>Monitoring</span><span>Dashboard</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/API_failure_predictor_project" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+
+              <article class="slide" data-index="6">
+                <div class="slide-inner">
+                  <div class="slide-top"><span class="slide-index">07</span><span class="slide-badge">Full-Stack</span></div>
+                  <h3>MultiCare Hospital</h3>
+                  <p class="slide-sub">Responsive healthcare website</p>
+                  <p class="slide-desc">Responsive hospital website built with Next.js, React, TypeScript and Tailwind CSS — departments, doctors, appointments, FAQs, multilingual support, emergency contacts and WhatsApp integration.</p>
+                  <div class="slide-metrics">
+                    <div><strong>Next.js</strong><span>framework</span></div>
+                    <div><strong>Multi</strong><span>lingual</span></div>
+                    <div><strong>Responsive</strong><span>UI</span></div>
+                  </div>
+                  <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind</span></div>
+                  <a class="slide-link" href="https://github.com/NamitaNV/Mutli_care-Speciality-hospital-website" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+
+            <button class="car-btn prev" id="carPrev" aria-label="Previous project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <button class="car-btn next" id="carNext" aria-label="Next project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <div class="carousel-foot">
+            <div class="dots" id="dots" role="tablist" aria-label="Choose project"></div>
+            <p class="car-hint">Drag to rotate · click a card to bring it forward</p>
+          </div>
+        </div>
+
+        <div class="projects-more reveal">
+          <a class="btn btn-outline" href="https://github.com/NamitaNV?tab=repositories" target="_blank" rel="noopener">
+            All 35 repositories on GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BACKGROUND ================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">05 — Background</p>
+            <h2 class="section-title reveal">Education &amp; <span class="gradient-text">credentials</span>.</h2>
+          </div>
+        </div>
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <span class="edu-kicker">Education</span>
+            <h3>B.E. Computer Science &amp; Engineering</h3>
+            <p class="edu-place">Chennai Institute of Technology · Chennai</p>
+            <div class="edu-meta">
+              <span class="chip">2021 — 2025</span>
+              <span class="chip">CGPA 7.66 / 10</span>
+            </div>
+            <div class="edu-school">
+              <p><span>Class XII · CBSE</span><strong>83% · 2021</strong></p>
+              <p><span>Class X · CBSE</span><strong>75% · 2019</strong></p>
+            </div>
+          </article>
+          <article class="edu-card reveal">
+            <span class="edu-kicker">Certifications</span>
+            <ul class="cert-list">
+              <li><span class="cert-mark">01</span>CCNA</li>
+              <li><span class="cert-mark">02</span>Cisco Cybersecurity Essentials</li>
+              <li><span class="cert-mark">03</span>Udacity — AI/ML for ATCI</li>
+              <li><span class="cert-mark">04</span>PCAP — Certified Associate in Python</li>
+            </ul>
+          </article>
+          <article class="edu-card reveal">
+            <span class="edu-kicker">Beyond the résumé</span>
+            <div class="extra-stat"><strong>260+</strong><span>LeetCode problems solved</span></div>
+            <div class="extra-stat"><strong>35</strong><span>public repositories on GitHub</span></div>
+            <div class="lang-row">
+              <span>English</span><span>Hindi</span><span>Tamil</span><span>Malayalam</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <p class="eyebrow"><span class="pulse-dot"></span> 06 — Contact</p>
+          <h2>Let's make something<br /><span class="gradient-text">people enjoy using</span>.</h2>
+          <p class="contact-sub">I'm open to full-time software engineering roles and internships — especially Python backend, GenAI or full-stack work. NAMI can answer questions, or you can reach me directly.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:namitanv0912@gmail.com">
+              namitanv0912@gmail.com
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <button class="btn btn-outline" data-open-chat>
+              <span class="mini-bot-icon" aria-hidden="true"><i></i><i></i></span>
+              Chat with NAMI
+            </button>
+            <button class="btn btn-ghost copy-btn" id="copyEmail" data-email="namitanv0912@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 5H6a2 2 0 0 0-2 2v9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span>Copy email</span>
+            </button>
+          </div>
+          <div class="contact-links">
+            <a href="https://github.com/NamitaNV" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/namita-nv-dev" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="tel:+917397272463">+91 73972 72463</a>
+            <a href="assets/Namita-Nandakumar-Varier-Resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Namita Nandakumar Varier. Built from scratch with HTML, CSS &amp; vanilla JS.</p>
+      <a href="#home" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ================= NAMI CHAT ================= -->
+  <button class="bot-launcher" id="botLauncher" aria-label="Open NAMI chat" aria-expanded="false" aria-controls="chatPanel">
+    <span class="mini-face" aria-hidden="true"><i></i><i></i><b></b></span>
+    <span class="launcher-ping" aria-hidden="true"></span>
+  </button>
+
+  <section class="chat-panel" id="chatPanel" aria-label="NAMI chat assistant" aria-hidden="true" inert>
+    <header class="chat-head">
+      <span class="chat-avatar" aria-hidden="true"><span class="mini-face"><i></i><i></i><b></b></span></span>
+      <div class="chat-id">
+        <strong>NAMI</strong>
+        <span><span class="live-dot"></span> Namita's portfolio bot</span>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close chat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <div class="chat-body" id="chatBody" aria-live="polite">
+      <div class="msg bot">
+        <p>Hey! I'm NAMI 👋 I can tell you about Namita's skills, projects, experience, education or how to reach her. What are you curious about?</p>
+      </div>
+      <div class="chat-chips" id="chatChips">
+        <button data-q="What are her skills?">Skills</button>
+        <button data-q="Show me her projects">Projects</button>
+        <button data-q="What's her experience?">Experience</button>
+        <button data-q="How do I contact her?">Contact</button>
+      </div>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <label class="sr-only" for="chatInput">Ask NAMI a question</label>
+      <input id="chatInput" type="text" autocomplete="off" placeholder="Ask me anything…" />
+      <button type="submit" aria-label="Send message">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-8-6 16-2.5-6.5L4 12Z"/></svg>
+      </button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
